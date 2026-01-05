@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Письмо Деду Морозу</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="letter-header">
+            <h1><i class="fas fa-gift"></i> Письмо Деду Морозу</h1>
+            <p>Новогоднее пожелание</p>
+        </div>
+        
+       
+        
+        
+        <div class="letter-content" id="letterContent">
+            <div class="snowflake" style="top: 10%; left: 5%;">❄</div>
+            <div class="snowflake" style="top: 20%; right: 10%;">❄</div>
+            <div class="snowflake" style="bottom: 30%; left: 15%;">❄</div>
+            <div class="snowflake" style="bottom: 15%; right: 20%;">❄</div>
+            
+            <div class="field">
+                <div class="field-label">Кому:</div>
+                <div class="field-content" contenteditable="true">Дорогой Дедушка Мороз!</div>
+            </div>
+            
+            <div class="field">
+                <div class="field-label">От кого (Имя, возраст, город):</div>
+                <div class="field-content" contenteditable="true">Омар, 26 лет Калининград - Махачкала</div>
+            </div>
+            
+            <div class="writing-line"></div>
+            
+            <div class="field">
+                <div class="field-label">Почему я решил поучаствовать в конкурсе:</div>
+                <div class="field-content" contenteditable="true" style="min-height: 120px;">
+                    Год был тяжелым, может хоть здесь повезет
+                </div>
+            </div>
+            
+            <div class="field">
+                <div class="field-label">Какой подарок я хочу получить от Деда Мороза:</div>
+                <div class="field-content" contenteditable="true" style="min-height: 120px;">
+                    Все что угодно! Всему буду рад!
+                </div>
+            </div>
+            
+            <div class="field">
+                <div class="field-label">Верю ли я в свою удачу и победу:</div>
+                <div class="field-content" contenteditable="true" style="min-height: 100px;">
+                    Полагаюсь на судьбу, но верю в чудо!
+                </div>
+            </div>
+            
+            <div class="writing-line"></div>
+            
+            <div class="field">
+                <div class="field-label">С наилучшими пожеланиями:</div>
+                <div class="field-content" contenteditable="true">
+                    С уважением и верой в новогоднее чудо!
+                </div>
+            </div>
+        </div>
+        
+        <div class="letter-footer">
+            <div class="signature">
+                <div class="field-content" contenteditable="true" style="display: inline-block; min-width: 200px; border: none; padding: 5px;">
+                    Омарчик
+                </div>
+            </div>
+            <div class="date">Дата: <span class="field-content" contenteditable="true" style="display: inline-block; min-width: 100px; border: none; padding: 5px;">Январь 2026</span></div>
+        </div>
+    </div>
+    
+    <div class="envelope" onclick="foldLetter()">
+        <div class="envelope-back"></div>
+        <div class="envelope-front">
+            <i class="fas fa-envelope-open"></i> Сложить
+        </div>
+    </div>
+    
+    <button class="print-btn" onclick="printLetter()">
+        <i class="fas fa-print"></i> Распечатать письмо
+    </button>
+    
+   <script src="./script.js"></script>
+</body>
+</html>
